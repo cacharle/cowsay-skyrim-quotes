@@ -1,0 +1,9 @@
+#!/bin/sh
+
+set -e
+
+quotes_path="${XDG_DATA_HOME:-"$HOME/.local/share"}/skyrim_quotes"
+cowsay_skyrim_quotes_path="${XDG_DATA_HOME:-"$HOME/.local/share"}/../bin/cowsay-skyrim-quotes"
+
+cp -v ./quotes "$quotes_path"
+cp -v ./cowsay-skyrim-quotes "$cowsay_skyrim_quotes_path"
